@@ -1,4 +1,4 @@
-const CACHE_NAME = 'classmate-studio-v3';
+const CACHE_NAME = 'classmate-studio-v3.1';
 const URLS_TO_CACHE = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', (event) => {
